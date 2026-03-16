@@ -1,6 +1,6 @@
 name: file operation in github
 
-on: workflow-dispatch
+on: workflow_dispatch
 
 jobs: 
     files:
