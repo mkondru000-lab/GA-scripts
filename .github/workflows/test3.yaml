@@ -1,0 +1,23 @@
+name: file operation in github
+
+on: push
+
+jobs: 
+    files:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: create file
+              run: echo "KK FUNDA TEST FILE" > demo.txt
+
+            - name: show file content
+              run: cat demo.txt
+
+            - name: list directory
+              run: ls -lrth 
+
+            - name: diplay the date
+              run: date
+
+            - name: display the present location
+              run: pwd
