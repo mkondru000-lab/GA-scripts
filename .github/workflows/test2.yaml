@@ -1,0 +1,15 @@
+name: testing workflow
+
+on: push
+
+jobs:
+    test-job:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: say hellow
+              run: echo "hellow from kk funda"
+
+            - name: display the date
+              run: date
+
